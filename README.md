@@ -1,4 +1,4 @@
-<img src="./assets/journey.svg" width="100%" alt="Tam’s Adventure — Developer’s Journey">
+<img src="./assets/coastal-breeze.svg" width="100%" alt="A traveler overlooking the PokeWar coast at sunset">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-pokewar.svg"><img src="./assets/intro-pokewar-light.svg" width="100%" alt="Hey, I'm Tam! Fullstack and indie game developer. Current quest: Building PokeWar. Companion: Mosskit."></picture>
 
