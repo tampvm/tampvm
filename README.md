@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/adventure.svg"><img src="./assets/adventure-light.svg" width="100%" alt="Tam's Adventure - Developer's Journey"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro.svg"><img src="./assets/intro-light.svg" width="100%" alt="Hey, I'm Tam! Fullstack and indie game developer. Current quest: Building PokeWar. Companion: Mosskit."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-pokewar.svg"><img src="./assets/intro-pokewar-light.svg" width="100%" alt="Hey, I'm Tam! Fullstack and indie game developer. Current quest: Building PokeWar. Companion: Mosskit."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill.svg"><img src="./assets/skill-light.svg" width="100%" alt="Skill Tree"></picture>
 
