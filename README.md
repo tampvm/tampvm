@@ -1,15 +1,1 @@
-<img src="./assets/coastal-breeze.svg" width="100%" alt="A traveler overlooking the PokeWar coast at sunset">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/snow-mosskit.svg"><img src="./assets/snow-mosskit-light.svg" width="100%" alt="Hey, I'm Tam! Fullstack and indie game developer. Current quest: Building PokeWar. Companion: Mosskit."></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill.svg"><img src="./assets/skill-light.svg" width="100%" alt="Skill Tree"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit.svg"><img src="./assets/toolkit-light.svg" width="100%" alt="Game Dev: Unity, Godot, Aseprite. Web: React, TypeScript, .NET. Tools: Git, VS Code, Docker."></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/featured.svg"><img src="./assets/featured-light.svg" width="100%" alt="Featured Projects"></picture>
-
-<img src="./assets/pokewar-ball.svg" width="49%" alt="PokeWar - GDScript  /  Godot"> <img src="./assets/monwar-grove.svg" width="49%" alt="Monwar - C#  /  Unity">
-
-<a href="https://github.com/uyentramle/elepla-fe"><img src="./assets/elepla-lavender.svg" width="49%" alt="Elepla - TypeScript  /  Web"></a> <a href="https://github.com/tampvm/milk-store-backend"><img src="./assets/milk-celadon.svg" width="49%" alt="Milk Store - C#  /  Backend"></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nightcamp.svg"><img src="./assets/nightcamp-light.svg" width="100%" alt="See you in the next adventure!"></picture>
+<img align="middle" src="./assets/charcoal-coastal-breeze.svg" width="100%" alt="A traveler overlooking the PokeWar coast at sunset"><img align="middle" src="./assets/charcoal-snow-mosskit.svg" width="100%" alt="Hey, I'm Tam! Fullstack and indie game developer. Current quest: Building PokeWar. Companion: Mosskit."><img align="middle" src="./assets/charcoal-skill.svg" width="100%" alt="Skill Tree"><img align="middle" src="./assets/charcoal-toolkit.svg" width="100%" alt="Game Dev: Unity, Godot, Aseprite. Web: React, TypeScript, .NET. Tools: Git, VS Code, Docker."><img align="middle" src="./assets/charcoal-featured.svg" width="100%" alt="Featured Projects"><img align="middle" src="./assets/charcoal-pokewar-ball.svg" width="50%" alt="PokeWar - GDScript  /  Godot"><img align="middle" src="./assets/charcoal-monwar-grove.svg" width="50%" alt="Monwar - C#  /  Unity"><a href="https://github.com/uyentramle/elepla-fe"><img align="middle" src="./assets/charcoal-elepla-lavender.svg" width="50%" alt="Elepla - TypeScript  /  Web"></a><a href="https://github.com/tampvm/milk-store-backend"><img align="middle" src="./assets/charcoal-milk-celadon.svg" width="50%" alt="Milk Store - C#  /  Backend"></a><img align="middle" src="./assets/charcoal-nightcamp.svg" width="100%" alt="See you in the next adventure!">

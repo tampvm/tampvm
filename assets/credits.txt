@@ -1,4 +1,4 @@
-Tool icons in toolkit.svg and toolkit-light.svg
+Tool icons in charcoal-toolkit.svg
 
 Unity, Godot, React, TypeScript, Git, VS Code and Docker via Devicon
 https://github.com/devicons/devicon
