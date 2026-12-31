@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/featured.svg"><img src="./assets/featured-light.svg" width="100%" alt="Featured Projects"></picture>
 
-<img src="./assets/pokewar-cerulean.svg" width="49%" alt="PokeWar - GDScript  /  Godot"> <img src="./assets/monwar-grove.svg" width="49%" alt="Monwar - C#  /  Unity">
+<img src="./assets/pokewar-ball.svg" width="49%" alt="PokeWar - GDScript  /  Godot"> <img src="./assets/monwar-grove.svg" width="49%" alt="Monwar - C#  /  Unity">
 
 <a href="https://github.com/uyentramle/elepla-fe"><img src="./assets/elepla-lavender.svg" width="49%" alt="Elepla - TypeScript  /  Web"></a> <a href="https://github.com/tampvm/milk-store-backend"><img src="./assets/milk-celadon.svg" width="49%" alt="Milk Store - C#  /  Backend"></a>
 
