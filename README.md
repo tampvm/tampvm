@@ -1,10 +1,10 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/adventure.svg"><img src="./assets/adventure-light.svg" width="100%" alt="Tam's Adventure - Developer's Journey"></picture>
+<img src="./assets/journey.svg" width="100%" alt="Tam’s Adventure — Developer’s Journey">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-pokewar.svg"><img src="./assets/intro-pokewar-light.svg" width="100%" alt="Hey, I'm Tam! Fullstack and indie game developer. Current quest: Building PokeWar. Companion: Mosskit."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill.svg"><img src="./assets/skill-light.svg" width="100%" alt="Skill Tree"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools.svg"><img src="./assets/tools-light.svg" width="100%" alt="Game Dev: Unity, Godot, Aseprite. Web: React, TypeScript, .NET. Tools: Git, VS Code, Docker."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit.svg"><img src="./assets/toolkit-light.svg" width="100%" alt="Game Dev: Unity, Godot, Aseprite. Web: React, TypeScript, .NET. Tools: Git, VS Code, Docker."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/featured.svg"><img src="./assets/featured-light.svg" width="100%" alt="Featured Projects"></picture>
 
